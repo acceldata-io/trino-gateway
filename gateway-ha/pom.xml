@@ -27,7 +27,7 @@
         <dep.mockito.version>5.15.2</dep.mockito.version>
         <dep.okhttp3.version>4.12.0</dep.okhttp3.version>
         <dep.trino.version>472.${odp.release.version}</dep.trino.version>
-        <dep.guava.version>33.4.8-jre</dep.guava.version>
+        <dep.guava.version>33.7.2-jre</dep.guava.version>
     </properties>
 
     <dependencies>
