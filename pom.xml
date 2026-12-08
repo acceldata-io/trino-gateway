@@ -57,7 +57,7 @@
         <air.check.skip-pmd>true</air.check.skip-pmd>
         <air.release.preparation-goals>clean verify -DskipTests</air.release.preparation-goals>
         <dep.jetty.version>12.0.34</dep.jetty.version>
-        <dep.jackson.version>2.18.6</dep.jackson.version>
+        <dep.jackson.version>2.21.8</dep.jackson.version>
         <dep.logback.version>1.5.25</dep.logback.version>
     </properties>
 
