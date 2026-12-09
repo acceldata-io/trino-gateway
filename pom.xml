@@ -89,6 +89,13 @@
             </dependency>
 
             <dependency>
+                <groupId>com.google.errorprone</groupId>
+                <artifactId>error_prone_annotations</artifactId>
+                <!-- Guava 33.7.2-jre needs 2.50.0. Airbase 215 manages 2.36.0.
+                     Do not set dep.errorprone.version; that also bumps error_prone_core. -->
+                <version>2.50.0</version>
+            </dependency>
+            <dependency>
                 <groupId>io.airlift</groupId>
                 <artifactId>units</artifactId>
                 <version>1.10</version>
@@ -109,13 +116,6 @@
                 <groupId>org.apache.mina</groupId>
                 <artifactId>mina-core</artifactId>
                 <version>2.2.8</version>
-            </dependency>
-            <dependency>
-                <groupId>com.google.errorprone</groupId>
-                <artifactId>error_prone_annotations</artifactId>
-                <!-- Guava 33.7.2-jre needs 2.50.0. Airbase 215 manages 2.36.0.
-                     Do not set dep.errorprone.version; that also bumps error_prone_core. -->
-                <version>2.50.0</version>
             </dependency>
             <dependency>
                 <groupId>org.glassfish.jersey.core</groupId>
